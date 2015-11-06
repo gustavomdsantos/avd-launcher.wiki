@@ -14,8 +14,8 @@ Documento de Especificação de Objetivos e Requisitos (EOR)
     * 2.3 [Descrição dos interessados do sistema](#23-descrição-dos-interessados-do-sistema)
 * 3. [Requisitos Funcionais - (Casos de Uso)](#3-Requisitos-Funcionais - (Casos de Uso))
 * 4. [Requisitos Não-Funcioniais](#4-Requisitos-Não-Funcionais)
-* 5. [Requisitos Futuros (RFUT)](#5-requisitos-futuros-RFUT)
-* 6. [Referências cruzadas complementares](#6-referências-cruzadas-complementares)
+<!--* 5. [Requisitos Futuros (RFUT)](#5-requisitos-futuros-RFUT)
+* 6. [Referências cruzadas complementares](#6-referências-cruzadas-complementares)-->
 
 1. Introdução
 -------------
