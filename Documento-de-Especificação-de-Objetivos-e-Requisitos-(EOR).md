@@ -210,7 +210,7 @@ problema do grande uso memória do Android Studio
 aberto junto com o emulador, logo o AVD-lancher não
 deve usar uma grande quantidade de memória RAM.
 
-5. Requisitos Futuros (RFUT)
+<!-- 5. Requisitos Futuros (RFUT)
 ---------------------------------
 
 | Ref.| Descrição | Caso de Uso |
@@ -237,4 +237,4 @@ Nesta seção são colocadas algumas referências cruzadas que podem ajudar o ra
 | Casos de Uso | Origem do Caso de Uso |
 |---------------------|--------------------------|
 | Colocar a identificação do requisito funcional |
-Colocar a origem do caso de uso. Pode ser uma entrevista, um questionário, ou outra técnica  qualquer de elicitação de requisito aplicada. |
+Colocar a origem do caso de uso. Pode ser uma entrevista, um questionário, ou outra técnica  qualquer de elicitação de requisito aplicada. |-->
