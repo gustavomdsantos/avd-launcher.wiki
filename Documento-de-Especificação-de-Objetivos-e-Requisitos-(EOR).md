@@ -69,13 +69,14 @@ Descrever os perfis de cada interessado envolvido com o sistema.
 |Cinza|já implementado
 |Vermelha|á implementar
 
+
 ### 3.2 Descrição de Casos de Uso
 
 **CSU1**- Selecionar AVD's
 
 	Ator(es): Usuário
 
-	Descrição: Neste caso de uso, o usuário inicializa o sistema DroidMetronome
+	Descrição: Neste caso de uso, o usuário poderá escolher qual AVD deseja emular.
 
 	Requisitos Funcionais:
 
@@ -88,117 +89,117 @@ Descrever os perfis de cada interessado envolvido com o sistema.
 
 	Ator(es): Usuário
 
-	Descrição: Neste caso de uso, o usuário inicializa o sistema DroidMetronome
+	Descrição: Neste caso de uso, o usuário poderá definir, durante aprimeira execução, qual diretório contém o SDK do android.
 
 	Requisitos Funcionais:
 
 | Ref.     |                          Descrição                       	| Categoria | Prioridade |
 |-------|----------------------------------------------------------|---------------|---------------|
-| RFUN 1.1 | Possibilitar ao usuário inicializar o sistema para sua utilização. | Evidente |Alta  |
+| RFUN 2.1 | Possibilitar ao usuário inicializar o sistema para sua utilização. | Evidente |Alta  |
 
 
 **CSU3**- Definir diretório dos AVD's
 
 	Ator(es): Usuário
 
-	Descrição: Neste caso de uso, o usuário inicializa o sistema DroidMetronome
+	Descrição: Neste caso de uso, o usuário poderá definir qual diretório contém os AVD' que poderão ser emulados.
 
 	Requisitos Funcionais:
 
 | Ref.     |                          Descrição                       	| Categoria | Prioridade |
 |-------|----------------------------------------------------------|---------------|---------------|
-| RFUN 1.1 | Possibilitar ao usuário inicializar o sistema para sua utilização. | Evidente |Alta  |
+| RFUN 3.1 | Possibilitar ao usuário inicializar o sistema para sua utilização. | Evidente |Alta  |
 
 
 **CSU4**- Usar emulador do android SDK
 
 	Ator(es): Usuário
 
-	Descrição: Neste caso de uso, o usuário inicializa o sistema DroidMetronome
+	Descrição: Neste caso de uso, o usuário inicializa o sistema com base no AVD selecionado previamente.
 
 	Requisitos Funcionais:
 
 | Ref.     |                          Descrição                       	| Categoria | Prioridade |
 |-------|----------------------------------------------------------|---------------|---------------|
-| RFUN 1.1 | Possibilitar ao usuário inicializar o sistema para sua utilização. | Evidente |Alta  |
+| RFUN 4.1 | Possibilitar ao usuário inicializar o sistema para sua utilização. | Evidente |Alta  |
 
 
 **CSU5**- Instalar APK
 
 	Ator(es): Usuário
 
-	Descrição: Neste caso de uso, o usuário inicializa o sistema DroidMetronome
+	Descrição: Neste caso de uso, o usuário deverá ser capaz de instalar aplicativos no AVD que está sendo emulado.
 
 	Requisitos Funcionais:
 
 | Ref.     |                          Descrição                       	| Categoria | Prioridade |
 |-------|----------------------------------------------------------|---------------|---------------|
-| RFUN 1.1 | Possibilitar ao usuário inicializar o sistema para sua utilização. | Evidente |Alta  |
+| RFUN 5.1 | Possibilitar ao usuário inicializar o sistema para sua utilização. | Evidente |Alta  |
 
 
 **CSU6**- Desinstalar APK
 
 	Ator(es): Usuário
 
-	Descrição: Neste caso de uso, o usuário inicializa o sistema DroidMetronome
+	Descrição: Neste caso de uso, o usuário deverá ser capaz de desinstalar aplicativos no AVD que está sendo emulado.
 
 	Requisitos Funcionais:
 
 | Ref.     |                          Descrição                       	| Categoria | Prioridade |
 |-------|----------------------------------------------------------|---------------|---------------|
-| RFUN 1.1 | Possibilitar ao usuário inicializar o sistema para sua utilização. | Evidente |Alta  |
+| RFUN 6.1 | Possibilitar ao usuário inicializar o sistema para sua utilização. | Evidente |Alta  |
 
 
 **CSU7**- Upload de arquivos para o AVD
 
 	Ator(es): Usuário
 
-	Descrição: Neste caso de uso, o usuário inicializa o sistema DroidMetronome
+	Descrição: Neste caso de uso, o usuário deverá ser capaz de enviar arquivos para o AVD que está sendo emulado.
 
 	Requisitos Funcionais:
 
 | Ref.     |                          Descrição                       	| Categoria | Prioridade |
 |-------|----------------------------------------------------------|---------------|---------------|
-| RFUN 1.1 | Possibilitar ao usuário inicializar o sistema para sua utilização. | Evidente |Alta  |
+| RFUN 7.1 | Possibilitar ao usuário inicializar o sistema para sua utilização. | Evidente |Alta  |
 
 
 **CSU8**- Download de arquivos do AVD
 
 	Ator(es): Usuário
 
-	Descrição: Neste caso de uso, o usuário inicializa o sistema DroidMetronome
+	Descrição: Neste caso de uso, o usuário deverá ser capaz de baixar arquivos do AVD que está sendo emulado.
 
 	Requisitos Funcionais:
 
 | Ref.     |                          Descrição                       	| Categoria | Prioridade |
 |-------|----------------------------------------------------------|---------------|---------------|
-| RFUN 1.1 | Possibilitar ao usuário inicializar o sistema para sua utilização. | Evidente |Alta  |
+| RFUN 8.1 | Possibilitar ao usuário inicializar o sistema para sua utilização. | Evidente |Alta  |
 
 
 **CSU9**- Instalar aplicativos google
 
 	Ator(es): Usuário
 
-	Descrição: Neste caso de uso, o usuário inicializa o sistema DroidMetronome
+	Descrição: Neste caso de uso, o usuário deverá ser capaz de instalar os aplicativos padrões da google no AVD que está sendo emulado.
 
 	Requisitos Funcionais:
 
 | Ref.     |                          Descrição                       	| Categoria | Prioridade |
 |-------|----------------------------------------------------------|---------------|---------------|
-| RFUN 1.1 | Possibilitar ao usuário inicializar o sistema para sua utilização. | Evidente |Alta  |
+| RFUN 9.1 | Possibilitar ao usuário inicializar o sistema para sua utilização. | Evidente |Alta  |
 
 
 **CSU10**- Enviar comandos abd para o AVD
 
 	Ator(es): Usuário
 
-	Descrição: Neste caso de uso, o usuário inicializa o sistema DroidMetronome
+	Descrição: Neste caso de uso, o usuário deverá ser capaz de enviar linhas de comando para o AVD que está sendo emulado utilizando o Android Debug Bridge (abd).
 
 	Requisitos Funcionais:
 
 | Ref.     |                          Descrição                       	| Categoria | Prioridade |
 |-------|----------------------------------------------------------|---------------|---------------|
-| RFUN 1.1 | Possibilitar ao usuário inicializar o sistema para sua utilização. | Evidente |Alta  |
+| RFUN 10.1 | Possibilitar ao usuário inicializar o sistema para sua utilização. | Evidente |Alta  |
 
 
 **CSU11**- Abrir janela "sobre"
@@ -211,7 +212,8 @@ Descrever os perfis de cada interessado envolvido com o sistema.
 
 | Ref.     |                          Descrição                       	| Categoria | Prioridade |
 |-------|----------------------------------------------------------|---------------|---------------|
-| RFUN 1.1 | Possibilitar ao usuário inicializar o sistema para sua utilização. | Evidente |Alta  |
+| RFUN 11.1 | Possibilitar ao usuário inicializar o sistema para sua utilização. | Evidente |Alta  |
+
 
 5. Requisitos Futuros (RFUT)
 ---------------------------------
