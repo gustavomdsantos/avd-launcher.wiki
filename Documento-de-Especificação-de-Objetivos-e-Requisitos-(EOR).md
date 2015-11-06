@@ -13,11 +13,11 @@ Documento de Especificação de Objetivos e Requisitos (EOR)
     * 2.2 [Domínio do problema e contexto de sua aplicação](#22-domínio-do-problema-e-contexto-de-sua-aplicação)
     * 2.3 [Descrição dos interessados do sistema](#23-descrição-dos-interessados-do-sistema)
 * 3. [Requisitos Funcionais - (Casos de Uso)](#3-Requisitos-Funcionais - (Casos de Uso))
-* 4. [Requisitos Não-Funcioniais](#4-Requisitos-Não-Funcionais)
-<!--* 5. [Requisitos Futuros (RFUT)](#5-requisitos-futuros-RFUT)
-* 6. [Referências cruzadas complementares](#6-referências-cruzadas-complementares)-->
+* 4. [Requisitos Não-Funcionais](#4-Requisitos-Não-Funcionais)  
+* 5. [Requisitos Futuros (RFUT)](#5-requisitos-futuros-RFUT)
+* 6. [Referências cruzadas complementares](#6-referências-cruzadas-complementares)
 
-1. Introdução
+ 1. Introdução
 -------------
 Este é um documento que tem por objetivo especificar os vários tipos de requistos referentes ao software AVD-Launcher, bem como fornecer informações referentes ao público-alvo e os casos de uso elaborados.
 
