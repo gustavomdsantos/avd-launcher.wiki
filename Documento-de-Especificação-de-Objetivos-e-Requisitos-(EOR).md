@@ -17,11 +17,10 @@ Documento de Especificação de Objetivos e Requisitos (EOR)
 * 4. [Requisitos Não-Funcioniais](#4-Requisitos-Não-Funcionais)
 * 5. [Requisitos Futuros (RFUT)](#5-requisitos-futuros-rfut)
 * 6. [Referências cruzadas complementares](#6-referências-cruzadas-complementares)
-* 7. [Aprovação Formal](#7-aprovação-formal)
-* 8. [Bibliografia](#8-bibliografia)
-* 9. [Anexos](#9-anexos)
+* 7. [Bibliografia](#7-bibliografia)
 
-## 1. Introdução
+1. Introdução
+-------------
 Este é um documento que tem por objetivo especificar os vários tipos de requistos referentes ao software AVD-Launcher, bem como fornecer informações referentes ao público-alvo e os casos de uso elaborados. 
 
 ### 1.1 Objetivos
@@ -39,7 +38,7 @@ CS: Caso de Uso
 RFUN: Requisito Funcional
 RNFUN: Requisito não funcional
 
-## 2. Descrição do problema e do sistema
+2. Descrição do problema e do sistema
 -----------------------------------------
 
 ### 2.1 Identificação e missão do Sistema
@@ -59,7 +58,7 @@ Descrever os perfis de cada interessado envolvido com o sistema.
 | Desenvolvedor | |
 | Usuário|
 
-## 3. Requisitos Funcionais - (Casos de Uso)
+3. Requisitos Funcionais - (Casos de Uso)
 --------------------------------------------
 
 ### 3.1 Diagramas de Caso de Uso e Lista de casos de uso
@@ -215,14 +214,14 @@ Descrever os perfis de cada interessado envolvido com o sistema.
 |-------|----------------------------------------------------------|---------------|---------------|
 | RFUN 1.1 | Possibilitar ao usuário inicializar o sistema para sua utilização. | Evidente |Alta  |
 
-## 5. Requisitos Futuros (RFUT)
+5. Requisitos Futuros (RFUT)
 ---------------------------------
 
 | Ref.| Descrição | Caso de Uso |
 |-----|-----------|-------------|
 ||||
 
-## 6. Referências cruzadas complementares
+6. Referências cruzadas complementares
 ---------------------------------------------
 
 Nesta seção são colocadas algumas referências cruzadas que podem ajudar o rastreamento futuro dos requisitos. Estes mapeamentos podem ser feitos em forma de matrizes de rastreabilidade como mostram os exemplos a seguir:
@@ -244,16 +243,8 @@ Nesta seção são colocadas algumas referências cruzadas que podem ajudar o ra
 | Colocar a identificação do requisito funcional |
 Colocar a origem do caso de uso. Pode ser uma entrevista, um questionário, ou outra técnica  qualquer de elicitação de requisito aplicada. |
 
-## 7. Aprovação Formal
----------------------------------------------
-
-Por meio deste documento, confirmo que os requisitos aqui presentes abordam todas as áreas do sistema a ser desenvolvido e de requisitos futuros (sejam elas melhorias ou novas funcionalidades), de forma a desenvolver um software com qualidade e segurança. Confirmo também que este documento aborda todos os requisitos e funcionalidades de forma correta e clara ao que foi solicitado e ao que foi dito e pedido nas entrevistas, etnografias e questionários. Confirmo também que não há requisitos extras neste documento, todos os requisitos aqui citados foram requeridos e atendem à alguma funcionalidade necessária.
-
-## 8. Bibliografia
+7. Bibliografia
 ---------------------------------------------
 
 [1] Ronaldo Lopes de Oliveira, EOR – Modelo de Documento de Especificação de Objetivos e Requisitos de Software, Versão 2.0, abril de 2014.
 Meta-Modelo usado como guia para definição do formato e conteúdo deste documento.
-
-## 9. Anexos
----------------------------------------------
