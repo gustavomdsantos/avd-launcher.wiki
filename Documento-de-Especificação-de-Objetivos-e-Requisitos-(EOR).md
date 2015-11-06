@@ -31,11 +31,11 @@ Este documento tem os seguintes objetivos:
 Esse software(AVD-Launcher) visa como público alvo os desenvolvedores em plataforma android, que utilizam da IDE Android Studio para o desenvolvimento dos seus projetos.
 
 ### 1.3 Definição de Siglas e Nomenclaturas
-AVD: Android Virtual Device
-CS: Caso de Uso
-RFUN: Requisito Funcional
-RNFUN: Requisito não funcional
-RFUT: Requisito futuro
+AVD: Android Virtual Device  
+CS: Caso de Uso  
+RFUN: Requisito Funcional  
+RNFUN: Requisito não funcional  
+RFUT: Requisito futuro  
 
 2. Descrição do problema e do sistema
 -----------------------------------------
