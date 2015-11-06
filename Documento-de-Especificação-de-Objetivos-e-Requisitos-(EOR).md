@@ -7,8 +7,7 @@ Documento de Especificação de Objetivos e Requisitos (EOR)
 * 1. [Introdução](#1-introdução)
     * 1.1 [Objetivos](#11-objetivos)
     * 1.2 [Público Alvo](#12-público-alvo)
-    * 1.3 [Organização do documento](#13-organização-do-documento)
-    * 1.4 [Definição de Siglas e Nomenclaturas](#14-definição-de-siglas-e-nomenclaturas)
+    * 1.3 [Definição de Siglas e Nomenclaturas](#14-definição-de-siglas-e-nomenclaturas)
 * 2. [Descrição do problema e do sistema](#2-descrição-do-problema-e-do-sistema)
     * 2.1 [Identificação e missão do Sistema](#21-identificação-e-missão-do-sistema)
     * 2.2 [Domínio do problema e contexto de sua aplicação](#22-domínio-do-problema-e-contexto-de-sua-aplicação)
@@ -32,7 +31,7 @@ Este documento tem os seguintes objetivos:
 ### 1.2 Público Alvo
 Esse software(AVD-Launcher) visa como público alvo os desenvolvedores em plataforma android, que utilizam da IDE Android Studio para o desenvolvimento dos seus projetos.
 
-### 1.4 Definição de Siglas e Nomenclaturas
+### 1.3 Definição de Siglas e Nomenclaturas
 AVD: Android Virtual Device
 CS: Caso de Uso
 RFUN: Requisito Funcional
