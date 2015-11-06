@@ -14,20 +14,8 @@ Incluir índice de conteúdo do documento que estiver sendo elaborado
     * 2.1 [Identificação e missão do Sistema](#21-identificação-e-missão-do-sistema)
     * 2.2 [Domínio do problema e contexto de sua aplicação](#22-domínio-do-problema-e-contexto-de-sua-aplicação)
     * 2.3 [Descrição dos interessados do sistema](#23-descrição-dos-interessados-do-sistema)
-* 3. [Requisitos e restrições não funcionais](#3-requisitos-e-restrições-não-funcionais)
-    * 3.1 [Requisitos e Restrições de Usabilidade (RUS)](#31-requisitos-e-restrições-de-usabilidade-rus)
-    * 3.2 [Requisitos e Restrições de Interface Homem-Computador (RHIC)](#32-requisitos-e-restrições-de-interface-homem-computador-rhic)
-    * 3.3 [Requisitos e Restrições de Interface Externa (RIEX)](#33-requisitos-e-restrições-de-interface-externa-riex)
-    * 3.4 [Requisitos e Restrições de Plataforma de Hardware (RPHW)](#34-requisitos-e-restrições-de-plataforma-de-hardware-rphw)
-    * 3.5 [Requisitos e Restrições de Plataforma de Software (RPSW)](#35-requisitos-e-restrições-de-plataforma-de-software-rpsw)
-    * 3.6 [Requisitos e Restrições de Desempenho (RDES)](#36-requisitos-e-restrições-de-desempenho-rdes)
-    * 3.7 [Requisitos e restrições de disponibilidade (RDIS)](#37-requisitos-e-restrições-de-disponibilidade-rdis)
-    * 3.8 [Requisitos e Restrições de Segurança (RSEG)](#38-requisitos-e-restrições-de-segurança-rseg)
-    * 3.9 [Requisitos e Restrições de Manutenibilidade (RMAN)](#39-requisitos-e-restrições-de-manutenibilidade-rman)
-    * 3.10 [Requisitos e Restrições de Documentação (RDOC)](#310-requisitos-e-restrições-de-documentação-rdoc)
-* 4. [Casos de Uso e Requisitos Funcionais](#4-casos-de-uso-e-requisitos-funcionais)
-    * 4.1 [Diagramas de Caso de Uso e Lista de casos de uso](#41-diagramas-de-caso-de-uso-e-lista-de-casos-de-uso)
-    * 4.2 [Descrição de Casos de Uso](#42-descrição-de-casos-de-uso)
+* 3. [Requisitos Funcionais - (Casos de Uso)](#3-Requisitos-Funcionais - (Casos de Uso))
+* 4. [Requisitos Não-Funcioniais](#4-Requisitos-Não-Funcionais)
 * 5. [Requisitos Futuros (RFUT)](#5-requisitos-futuros-rfut)
 * 6. [Referências cruzadas complementares](#6-referências-cruzadas-complementares)
 * 7. [Aprovação Formal](#7-aprovação-formal)
@@ -35,25 +23,22 @@ Incluir índice de conteúdo do documento que estiver sendo elaborado
 * 9. [Anexos](#9-anexos)
 
 ## 1. Introdução
-
 Este é um documento que tem por objetivo especificar os vários tipos de requistos referentes ao software AVD-Launcher, bem como fornecer informações referentes ao público-alvo e os casos de uso elaborados. 
 
 ### 1.1 Objetivos
-
 Este documento tem os seguintes objetivos:
-•	Definir os interessados no sistema e as suas necessidades que devem ser satisfeitas pelo sistema a ser desenvolvido;
-•	Derivar os casos de uso e requisitos do sistema de forma a orientar a equipe de que será responsável pelo seu desenvolvimento/manutenção;
-•	Prover uma base para avaliação de prazos e custos de desenvolvimento/manutenção;
-•	Facilitar a transferência dos produtos do desenvolvimento para novos usuários, novos clientes, novos ambientes operacionais e novas equipes de desenvolvimento e manutenção;
+•	Prover a partir da leitura do software uma compreensão de sua concepção, e criação de artefatos de documentações para o software.
+•	Definir os interessados no sistema e as suas necessidades que deu o surgimento ao Avd-Launcher.
+•	Definir a partir do codigo fonte os casos de uso e requisitos do sistema de forma a orientar os interessados no programa, afim de facilitar o trabalho de continuação do sistema bem como sua manutenção;
 
 ### 1.2 Público Alvo
-
 Esse software(AVD-Launcher) visa como público alvo os desenvolvedores em plataforma android, que utilizam da IDE Android Studio para o desenvolvimento dos seus projetos.
 
-
 ### 1.4 Definição de Siglas e Nomenclaturas
-
-Definir e explicar sucintamente siglas e nomencalturas utilizadas neste documento.
+AVD: Android Virtual Device
+CS: Caso de Uso
+RFUN: Requisito Funcional
+RNFUN: Requisito não funcional
 
 ## 2. Descrição do problema e do sistema
 -----------------------------------------
@@ -74,227 +59,11 @@ Descrever os perfis de cada interessado envolvido com o sistema.
 |:----------------:	|---------	|
 | Nome do perfil do interessado. Por exemplo: (cliente, atendente, vendedor, gerente comercial, etc.) | Descrever o perfil do interessado e como se espera que seja sua interação com o sistema direta ou indiretamente. Por exemplo, o vendedor da loja é a pessoa que atende os clientes e registra as vendas que são feitas. |
 
-## 3. Requisitos e restrições não funcionais
+## 3. Requisitos Funcionais - (Casos de Uso)
 --------------------------------------------
 
-Elaborar uma lista de todos os requisitos não funcionais. Considerar requisitos de informação, de interface, de projeto, de arquitetura de software, de plataforma de hardware, de plataforma de software, de plataforma de comunicação, de desempenho, de disponibilidade, de segurança, de manutenibilidade, de portabilidade e de documentação. A lista poderá ser dividida por tipo de requisito, mas é importante que os requisitos tenham uma identificação única para que possam ser referenciados sem ambigüidades no futuro.
-
-### 3.1 Requisitos e Restrições de Usabilidade (RUS)
-
-Elaborar uma lista de todas as necessidades de informação que o software não pode deixar de atender. Esta lista deverá ser classificada em informações cadastrais e informações gerenciais. Por exemplo, para um software de vendas existem, entre outras, as seguintes necessidades de informação:
-Exemplo:
-
-| Ref. 	|              Descrição                                               	| Caso de Uso     	|
-|------	|-------------------------------------------------------------------	|-----------------	|
-| RINFx | Descrição do requisito RINFx  | CSUy, CSUm ...  |
-
-Estes requisitos de informação são importantes para verificar a qualidade da modelagem de dados que for feita.
-
-### 3.2	Requisitos e Restrições de Interface Homem-Computador (RHIC)
-
-Definir os aspectos de Interface Homem Computador (IHC) como: conteúdo de informações, fatores ergonômicos, dispositivos de interação, formato de apresentação, tipo de diálogo, e mecanismos de ajuda alocados a cada perfil/grupo/tarefa de usuário. Descrever, em particular, os requisitos de usabilidade para cada perfil/grupo/tarefa de usuário. Por exemplo, pode-se definir como requisito que as opções de menu do sistema tenham teclas de atalho associadas.
-Exemplo:
-
-| Ref.  	|                          Descrição                       	| Caso de Uso |
-|-------	|----------------------------------------------------------	|---------------|
-| RIHCx 	| Descrição do requisito RIHCx | CSUy, CSUm ... |
-
-### 3.3 Requisitos e Restrições de Interface Externa (RIEX)
-
-Identificar e descrever as interfaces com outros softwares/sistemas que o software deverá prover. Por exemplo, um software comercial deve gerar informações para o Sistema de Arrecadação da Secretaria da Fazenda Estadual. O formato dessas informações e o protocolo de envio são definidos pela própria secretaria, e atender essas definições é um requisito do software.
-Exemplo:
-
-| Ref.  	|                          Descrição                       	| Caso de Uso |
-|-------	|----------------------------------------------------------	|---------------|
-| RIEXx 	| Descrição do requisito RIEXx | CSUy, CSUm ...	|
-
-### 3.4 Requisitos e Restrições de Plataforma de Hardware (RPHW)
-
-Identificar e descrever requisitos e restrições relacionadas com a plataforma de hardware que será utilizada pelo software:
-Exemplo:
-
-| Ref.  	|                          Descrição                       	| Caso de Uso |
-|-------	|----------------------------------------------------------	|---------------|
-| RPHWx	| Descrição do requisito RPHWx | CSUy, CSUm ... |
-
-### 3.5 Requisitos e Restrições de Plataforma de Software (RPSW)
-
-Se o software tiver que ser executado em plataformas de software específicas, essas plataformas de software deverão ser definidas:
-1. Sistema Operacional: identificar e descrever o sistema operacional em que o software deverá ser executado;
-2. Softwares Básicos: identificar SGBD, linguagem de programação, ferramentas CASE e outros.
-Se houver mais de uma plataforma de software, deve-se especificar qual a plataforma principal e em que situações as outras plataformas podem ser utilizadas.
-Exemplo:
-
-| Ref.  	|                          Descrição                       	| Caso de Uso |
-|-------	|----------------------------------------------------------	|---------------|
-| RPSWx | Descrição do requisito RSPWx | CSUy, CSUm ... |
-
-### 3.6 Requisitos e Restrições de Desempenho (RDES)
-
-Identificar e descrever os requisitos e restrições de desempenho do software.
-Exemplo:
-
-| Ref.  	|                          Descrição                       	| Caso de Uso |
-|-------	|----------------------------------------------------------	|---------------|
-| RDESx | Descrição do requisito RDESx | CSUy, CSUm ... |
-
-### 3.7 Requisitos e restrições de disponibilidade (RDIS).
-
-Especificar os requisitos de disponibilidade necessários para o software de uma forma global:
-1. Período de disponibilidade: horário comercial, 24 horas por dia, etc.
-2. Período máximo para recuperação do software em caso de falha.
-Devem ser definidos os tipos de falha e a tolerância aceitável para cada tipo de falha. Os tipos de falha podem ser definidos em função dos requisitos funcionais e de dados, mas não se restringem a estes. Por exemplo: a função “Registrar Venda” deve ter um tempo para recuperação de falha de no máximo uma hora (o que significa que esta função não poderá ficar mais do que uma hora indisponível para o usuário em nenhuma circunstância).
-Exemplo:
-
-| Ref.  	|                          Descrição                       	| Caso de Uso |
-|-------	|----------------------------------------------------------	|---------------|
-| RDISx	| Descrição do requisito RDISx | CSUy, CSUm ... |
-
-### 3.8 Requisitos e Restrições de Segurança (RSEG)
-
-Especificar os requisitos de segurança necessários para controle de acesso ao software. Definir a necessidade, por exemplo, de:
-1. Verificação de senha;
-2. Criptografia de dados;
-3. Registro das operações efetuadas;
-4. Habilitação de funções por perfil de usuário;
-5. Acesso seletivo aos dados e funções.
-Exemplo:
-
-| Ref.  	|              Descrição                      	| Caso de Uso 	|
-|-------	|------------------------------------------	|-------------	|
-| RSEGx | Descrição do requisito RSEGx | CSUy, CSUm ... |
-
-### 3.9 Requisitos e Restrições de Manutenibilidade (RMAN)
-
-Especificar os requisitos que visam facilitar a manutenção posterior do software, tais como:
-1. Requisitos de reutilização (exemplo: uso de implementação orientada a objetos; bibliotecas de classes e padrões de projeto);
-2. Requisitos de modularização (exemplo: valores para métricas de acoplamento entre módulos; máximo de pontos de função por módulo);
-3. Requisitos de configuração (exemplo: regras para controle de versões);
-4. Requisitos de documentação (exemplo: documentação de programa)
-Exemplo:
-
-| Ref.  	|                          Descrição                       	| Caso de Uso |
-|-------	|----------------------------------------------------------	|---------------|
-| RMANx	| Descrição do requisito RMANx | CSUy, CSUm ... |
-
-### 3.10 Requisitos e Restrições de Documentação (RDOC)
-
-Especificar os requisitos de documentação do produto de software que será desenvolvido.
-Exemplo:
-
-| Ref.  	|                          Descrição                       	| Caso de Uso |
-|-------	|----------------------------------------------------------	|---------------|
-| RDOCx | Descrição do requisito RDOCx | CSUy, CSUm ... |
-
-## 4. Casos de Uso e Requisitos Funcionais
+## 4. Requisitos Não-Funcionais
 ---------------------------------
-
-### 4.1 Diagramas de Caso de Uso e Lista de casos de uso
-
-![](http://postimg.org/image/skrz04i6x/)
-
-### 4.2 Descrição de Casos de Uso
-
-**CSU1**- Definir compasso
-	Ator(es): Usuário
-	Descrição: Neste caso de uso, o usuário define a divisão quantitativa de pulsos e repousos em uma composição musical.
-	Requisitos Funcionais:
-
-| Ref.     |                          Descrição                       	| Categoria | Prioridade |
-|-------|----------------------------------------------------------|---------------|---------------|
-| RFUN 1.1 | Possibilitar ao usuário definir os padrões de pulsos e repousos. | Evidente |Alta  |
-
-**CSU2**- Definir velocidade do compasso do metrônomo
-	Ator(es): Usuário
-	Descrição: Este caso de uso ocorre quando o usuário precisa modificar a velocidade dos batimentos do metrônomo, sendo estes medidos em BPM (batidas por minuto).
-	Requisitos Funcionais:
-
-| Ref.     |                          Descrição                       	| Categoria | Prioridade |
-|-------|----------------------------------------------------------|---------------|---------------|
-| RFUN 2.1 | Possibilitar ao usuário modificar a velocidade com que as batidas ocorrem antes de iniciar as batidas. | Evidente |Alta  |
-| RFUN 2.2 | O usuário pausa os batimentos para regular o intervalo das batidas | Oculta |Média  |
-
-**CSU3**- Definir som do compasso
-	Ator(es): Usuário
-	Descrição: O usuário tem a possibilidade de selecionar alguns sons pré-definidos. Estes sons estarão já no “.apk”, de forma que o usuário possa selecionar o que mais lhe agradar.
-	Requisitos Funcionais:
-
-| Ref.     |                          Descrição                       	| Categoria | Prioridade |
-|-------|----------------------------------------------------------|---------------|---------------|
-| RFUN 3.1 | Possibilitar ao usuário selecionar uma melodia de batida para tocar em um loop na velocidade selecionada. | Evidente |Alta  |
-
-**CSU4**- Colocar timer de funcionamento do metrônomo
-	Ator(es): Usuário
-	Descrição: O usuário tem a possibilidade de definir um tempo de duração das batidas.
-	Requisitos Funcionais:
-
-| Ref.     |                          Descrição                       	| Categoria | Prioridade |
-|-------|----------------------------------------------------------|---------------|---------------|
-| RFUN 4.1 | Possibilitar que o usuário defina o tempo de duração das batidas, sendo este medido em minutos. | Evidente | Média |
-| RFUN 4.2 | O usuário pode optar por pausar os batimentos antes do tempo pré-determinado. | Evidente | Média |
-
-**CSU5**- Escolher figura rítmica
-	Ator(es): Usuário
-	Descrição: A figura rítmica é uma parte fundamental para o funcionamento de um metrônomo, sendo este o responsável por definir a duração do compasso.
-	Requisitos Funcionais:
-
-| Ref.     |                          Descrição                       	| Categoria | Prioridade |
-|-------|----------------------------------------------------------|---------------|---------------|
-| RFUN 5.1 | O usuário tem a opção de selecionar uma figura  rítmica para definir o compasso. | Evidente | Alta|
-
-**CSU6**- Visualizar informações sobre o aplicativo
-	Ator(es): Usuário
-	Descrição: Dentro das configurações será disponibilizado para o usuário algumas informações a respeito do sistema “DroidMetronome”.
-	Requisitos Funcionais:
-
-| Ref.     |                          Descrição                       	| Categoria | Prioridade |
-|-------|----------------------------------------------------------|---------------|---------------|
-| RFUN 6.1 | O usuário tem a possibilidade de consultar as informações a respeito do sistema “DroidMetronome”. | Evidente | Média |
-
-**CSU7**- Definir modo vibratório
-	Ator(es): Usuário
-	Descrição: O sistema contará com a possibilidade de além dos sons das batidas, o aparelho poderá vibrar de forma a acompanhar os batimentos.
-	Requisitos Funcionais:
-
-| Ref.     |                          Descrição                       	| Categoria | Prioridade |
-|-------|----------------------------------------------------------|---------------|---------------|
-| RFUN 7.1 | Possibilitar que o usuário ative o modo vibratório, onde o aparelho vibrará a cada batimento. | Evidente | Baixa |
-
-  **CSU8**- Definir modo LED
-	Ator(es): Usuário
-	Descrição: Descrição: O sistema contará com a possibilidade de além dos sons das batidas e das vibrações do aparelho, o aparelho poderá acender e desligar a luz LED do aparelho de forma a acompanhar os batimentos.
-	Requisitos Funcionais:
-
-| Ref.     |                          Descrição                       	| Categoria | Prioridade |
-|-------|----------------------------------------------------------|---------------|---------------|
-| RFUN 8.1 | Possibilitar que o usuário ative o modo LED, onde o aparelho acenderá e deligará a luz LED do aparelho a cada batimento. | Evidente | Baixa |
-
-**CSU9**- Definir modo Auto-Lock
-	Ator(es): Usuário
-	Descrição: Durante a reprodução do aplicativo, o usuário tem a opção de bloquear o aplicativo para que a tela não seja bloqueada.
-	Requisitos Funcionais:
-
-| Ref.     |                          Descrição                       	| Categoria | Prioridade |
-|-------|----------------------------------------------------------|---------------|---------------|
-| RFUN 9.1 | O usuário tem a possibilidade de ativar e desativar o modo Auto-Lock, no qual impede que o sistema entre em modo de descanso. | Evidente | Média|
-
-**CSU10**- Integrar com redes sociais
-	Ator(es): Usuário
-	Descrição: O usuário tem a possibilidade de divulgar que está usando o sistema “DroidMetronome” para as redes sociais como Twitter, Facebook, Whattsapp entre outros.
-	Requisitos Funcionais:
-
-| Ref.     |                          Descrição                       	| Categoria | Prioridade |
-|-------|----------------------------------------------------------|---------------|---------------|
-| RFUN 10.1 | O usuário pode compartilhar nas redes sociais que está utilizando o sistema “DroidMetronome”. | Evidente | Média|
-
-**CSU11**- Reproduzir compasso
-	Ator(es): Usuário
-	Descrição: Neste caso de uso, inicia-se as batidas do metrônomo com as configurações selecionadas pelo usuário.
-	Requisitos Funcionais:
-
-| Ref.     |                          Descrição                       	| Categoria | Prioridade |
-|-------|----------------------------------------------------------|---------------|---------------|
-| RFUN 11.1 | Quando as configurações do metrônomo são definidas, o usuário inicia as batidas. | Evidente | Alta|
 
 ## 5. Requisitos Futuros (RFUT)
 ---------------------------------
