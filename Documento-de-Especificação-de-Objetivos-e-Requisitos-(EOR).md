@@ -13,9 +13,7 @@ Documento de Especificação de Objetivos e Requisitos (EOR)
     * 2.2 [Domínio do problema e contexto de sua aplicação](#22-domínio-do-problema-e-contexto-de-sua-aplicação)
     * 2.3 [Descrição dos interessados do sistema](#23-descrição-dos-interessados-do-sistema)
 * 3. [Requisitos Funcionais (Casos de Uso)](#3-requisitos-funcionais-(casos-de-uso))
-* 4. [Requisitos Não-Funcionais](#4-requisitos-não-funcionais)  
-* 5. [Requisitos Futuros (RFUT)](#5-requisitos-futuros-rfut)
-* 6. [Referências cruzadas complementares](#6-Referencias-cruzadas-complementares)
+* 4. [Requisitos Não-Funcionais](#4-requisitos-não-funcionais) 
 
  1. Introdução
 -------------
@@ -46,16 +44,14 @@ O sistema nomeado de AVD-Launcher tem como objetivo facilitar o trabalho dos des
 
 ### 2.2 Domínio do problema e contexto de sua aplicação
 
-Os desenvolvedores na plataforma android tem um pequeno problema em ver suas aplicações, que é ter atrelado a execução do emulador de um celular à execução da IDE Andoid Studio, ou seja, para executar somente o emulador, é necessário que seja executado a IDE, o que tomaria uma grande quantidade de recursos do PC em que se encontra, que as vezes não são necessárias.
+Os desenvolvedores na plataforma android tem um pequeno problema em ver diretamente suas aplicações, em que a execução do emulador de um celular é atrelada à execução da IDE Andoid Studio, ou seja, para executar o emulador, é necessário que seja executado a IDE, o que tomaria uma grande quantidade de recursos do PC em que se encontra e que as vezes não é necessária.
 
 ### 2.3 Descrição dos interessados do sistema
 
-Descrever os perfis de cada interessado envolvido com o sistema.
-
 | Interessado(s)| Descrição|
 |---------------|----------|
-|Programador| Pessoa capacitada e responsável por desenvolver aplicativos android. O que o torna o principal interessado no programa, uma vez que sua solução é agilizar e otimizar o trabalho do programador. |
-|Usuario| Pessoal comum que queira conhecer ou ate mesmo usar o programa|
+|Programador| Pessoa capacitada e responsável por desenvolver aplicativos android. O que o torna o principal interessado no programa, uma vez que este sistema provêm uma facilidade no seu desenvolvimento. |
+|Usuario comum| Qualquer pessoa que não programa, que queira conhecer ou ate mesmo usar o programa para outros fins|
 
 3. Requisitos Funcionais (Casos de Uso)
 --------------------------------------------
@@ -209,32 +205,3 @@ O programa foi desenvolvido com o foco de resolver o
 problema do grande uso memória do Android Studio
 aberto junto com o emulador, logo o AVD-lancher não
 deve usar uma grande quantidade de memória RAM.
-
-<!-- 5. Requisitos Futuros (RFUT)
----------------------------------
-
-| Ref.| Descrição | Caso de Uso |
-|-----|-----------|-------------|
-||||
-
-6. Referências cruzadas complementares
----------------------------------------------
-
-Nesta seção são colocadas algumas referências cruzadas que podem ajudar o rastreamento futuro dos requisitos. Estes mapeamentos podem ser feitos em forma de matrizes de rastreabilidade como mostram os exemplos a seguir:
-
-|Requisitos Funcionais | Requisitos Não-Funcionais|
-|---------------------|--------------------------|
-|Colocar identificação do requisito funcional|Colocar a identificação do requisito não funcional vinculado|
-
-|Requisitos Funcionais | Origem do Requisito |
-|---------------------|--------------------------|
-| Colocar identificação dos requisitos funcionais | Colocar a origem do requisito. Pode ser uma entrevista, um questionário, ou outra técnica qualquer de elicitação de requisito aplicada. |
-
-|Requisitos Não-Funcionais | Origem do Requisito |
-|---------------------|--------------------------|
-| Colocar identificação dos requisitos não-funcionais | Colocar a origem do requisito. Pode ser uma entrevista, um questionário, ou outra técnica qualquer de elicitação de requisito aplicada. |
-
-| Casos de Uso | Origem do Caso de Uso |
-|---------------------|--------------------------|
-| Colocar a identificação do requisito funcional |
-Colocar a origem do caso de uso. Pode ser uma entrevista, um questionário, ou outra técnica  qualquer de elicitação de requisito aplicada. |-->
