@@ -5,9 +5,6 @@
 ### Gerência de Projeto
  * [Documento de Visão](Documento de Visão)
 
-### Gerência de Configuração
- * [Plano de Gerência de Configuração](Plano de Gerência de Configuração)
-
 ### Requisitos e Arquitetura
  * [Documento de Especificação de Objetivos e Requisitos (EOR)](Documento de Especificação de Objetivos e Requisitos (EOR))
  * [Documento de Arquitetura de Software (DAS)](Documento de Arquitetura de Software (DAS))*
