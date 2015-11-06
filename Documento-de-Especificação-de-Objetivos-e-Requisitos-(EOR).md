@@ -17,7 +17,7 @@ Documento de Especificação de Objetivos e Requisitos (EOR)
 
  1. Introdução
 -------------
-Este é um documento que tem por objetivo especificar os vários tipos de requistos referentes ao software AVD-Launcher, bem como fornecer informações referentes ao público-alvo e os casos de uso elaborados.
+Este é um documento que tem por objetivo especificar os vários tipos de requisitos referentes ao software AVD-Launcher, bem como fornecer informações referentes ao público-alvo e os casos de uso elaborados.
 
 ### 1.1 Objetivos
 Este documento tem os seguintes objetivos:
