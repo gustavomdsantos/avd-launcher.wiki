@@ -12,10 +12,10 @@ Documento de Especificação de Objetivos e Requisitos (EOR)
     * 2.1 [Identificação e missão do Sistema](#21-identificação-e-missão-do-sistema)
     * 2.2 [Domínio do problema e contexto de sua aplicação](#22-domínio-do-problema-e-contexto-de-sua-aplicação)
     * 2.3 [Descrição dos interessados do sistema](#23-descrição-dos-interessados-do-sistema)
-* 3. [Requisitos Funcionais - (Casos de Uso)](#3-Requisitos-Funcionais - (Casos de Uso))
-* 4. [Requisitos Não-Funcionais](#4-Requisitos-Não-Funcionais)  
-* 5. [Requisitos Futuros (RFUT)](#5-requisitos-futuros-RFUT)
-* 6. [Referências cruzadas complementares](#6-referências-cruzadas-complementares)
+* 3. [Requisitos Funcionais (Casos de Uso)](#3-requisitos-funcionais-(casos-de-uso))
+* 4. [Requisitos Não-Funcionais](#4-requisitos-não-funcionais)  
+* 5. [Requisitos Futuros (RFUT)](#5-requisitos-futuros-rfut)
+* 6. [Referências cruzadas complementares](#6-Referencias-cruzadas-complementares)
 
  1. Introdução
 -------------
@@ -57,7 +57,7 @@ Descrever os perfis de cada interessado envolvido com o sistema.
 |Programador| Pessoa capacitada e responsável por desenvolver aplicativos android. O que o torna o principal interessado no programa, uma vez que sua solução é agilizar e otimizar o trabalho do programador. |
 |Usuario| Pessoal comum que queira conhecer ou ate mesmo usar o programa|
 
-3. Requisitos Funcionais - (Casos de Uso)
+3. Requisitos Funcionais (Casos de Uso)
 --------------------------------------------
 
 ### 3.1 Diagramas de Caso de Uso e Lista de casos de uso
