@@ -76,22 +76,24 @@ Descrever os perfis de cada interessado envolvido com o sistema.
 
 	Ator(es): Usuário
 	Descrição: Neste caso de uso, o usuário poderá escolher qual AVD deseja emular.
-	Requisitos Funcionais:
+**Requisitos Funcionais:**
 
 | Ref.     |                          Descrição                       	| Categoria | Prioridade |
 |----------|------------------------------------------------------------|---------------|--------|
-| RFUN 1.1 | Possibilitar ao usuário inicializar o sistema para sua utilização. | Evidente |Alta  |
+| RFUN 1.1 | Abrir lista de AVDs encontrados para o usuário escolher qual deseja executar | Evidente |Alta  |
 
 
 **CSU2**- Definir diretório do android SDK
 
 	Ator(es): Usuário
 	Descrição: Neste caso de uso, o usuário poderá definir, durante aprimeira execução, qual diretório contém o SDK do android.
-	Requisitos Funcionais:
+**Requisitos Funcionais:**
 
 | Ref.     |                          Descrição                       	| Categoria | Prioridade |
 |----------|------------------------------------------------------------|-----------|------------|
-| RFUN 2.1 | Possibilitar ao usuário inicializar o sistema para sua utilização. | Evidente |Alta  |
+| RFUN 2.1 | Abrir janela para o usuário escolher o diretório do android SDK | Evidente |Alta |  
+| RFUN 2.2 | Após RFUN 2.2, verificar automaticamente se o diretório informado pelo usuário é válido | Oculta |Alta |
+
 
 
 **CSU3**- Definir diretório dos AVD's
@@ -102,80 +104,85 @@ Descrever os perfis de cada interessado envolvido com o sistema.
 
 | Ref.     |                          Descrição                       	| Categoria | Prioridade |
 |----------|------------------------------------------------------------|-----------|------------|
-| RFUN 3.1 | Possibilitar ao usuário inicializar o sistema para sua utilização. | Evidente |Alta  |
+| RFUN 3.1 | Abrir janela para o usuário escolher o diretório dos AVDs | Evidente |Alta  |  
+| RFUN 3.2 | Após RFUN 3.2, verificar automaticamente se o diretório informado pelo usuário é válido| Oculta |Alta  |
 
 
 **CSU4**- Usar emulador do android SDK
 
 	Ator(es): Usuário
 	Descrição: Neste caso de uso, o usuário inicializa o sistema com base no AVD selecionado previamente.
-	Requisitos Funcionais:
+	**Requisitos Funcionais:**
 
 | Ref.     |                          Descrição                       	| Categoria | Prioridade |
 |----------|------------------------------------------------------------|-----------|------------|
-| RFUN 4.1 | Possibilitar ao usuário inicializar o sistema para sua utilização. | Evidente |Alta  |
+| RFUN 4.1 | Após CSU1, abrir o emulador do Android SDK | Evidente |Alta  |
 
 
 **CSU5**- Instalar APK
 
 	Ator(es): Usuário
 	Descrição: Neste caso de uso, o usuário deverá ser capaz de instalar aplicativos no AVD que está sendo emulado.
-	Requisitos Funcionais:
+**Requisitos Funcionais:**
 
 | Ref.     |                          Descrição                       	| Categoria | Prioridade |
 |----------|------------------------------------------------------------|-----------|------------|
-| RFUN 5.1 | Possibilitar ao usuário inicializar o sistema para sua utilização. | Evidente |Alta  |
+| RFUN 5.1 | Abrir janela para o usuário escolher o .apk que deseja instalar | Evidente |Alta  |
 
 
 **CSU6**- Desinstalar APK
 
 	Ator(es): Usuário
 	Descrição: Neste caso de uso, o usuário deverá ser capaz de desinstalar aplicativos no AVD que está sendo emulado.
-	Requisitos Funcionais:
+
+**Requisitos Funcionais:**
 
 | Ref.     |                          Descrição                       	| Categoria | Prioridade |
 |----------|------------------------------------------------------------|-----------|------------|
-| RFUN 6.1 | Possibilitar ao usuário inicializar o sistema para sua utilização. | Evidente |Alta  |
+| RFUN 6.1 | Abrir lista dos .apks instalados para o usuário escolher qual deles deseja desinstalar | Evidente |Alta  |
 
 
 **CSU7**- Upload de arquivos para o AVD
 
 	Ator(es): Usuário
 	Descrição: Neste caso de uso, o usuário deverá ser capaz de enviar arquivos para o AVD que está sendo emulado.
-	Requisitos Funcionais:
+
+**Requisitos Funcionais:**
 
 | Ref.     |                          Descrição                       	| Categoria | Prioridade |
 |----------|------------------------------------------------------------|-----------|------------|
-| RFUN 7.1 | Possibilitar ao usuário inicializar o sistema para sua utilização. | Evidente |Alta  |
+| RFUN 7.1 | Abrir janela do gerenciador de arquivos para o usuário escolher quais arquivos deseja enviar para o AVD | Evidente |Alta  |
 
 
 **CSU8**- Download de arquivos do AVD
 
 	Ator(es): Usuário
 	Descrição: Neste caso de uso, o usuário deverá ser capaz de baixar arquivos do AVD que está sendo emulado.
-	Requisitos Funcionais:
+
+**Requisitos Funcionais:**
 
 | Ref.     |                          Descrição                       	| Categoria | Prioridade |
 |----------|------------------------------------------------------------|-----------|------------|
-| RFUN 8.1 | Possibilitar ao usuário inicializar o sistema para sua utilização. | Evidente |Alta  |
+| RFUN 8.1 |Abrir janela listando os arquivos do AVD, para o usuário escolher quais deles deseja adicionar adicionar a sua máquina| Evidente |Alta  |
 
 
 **CSU9**- Instalar aplicativos google
 
 	Ator(es): Usuário
 	Descrição: Neste caso de uso, o usuário deverá ser capaz de instalar os aplicativos padrões da google no AVD que está sendo emulado.
-	Requisitos Funcionais:
+**Requisitos Funcionais:**
 
 | Ref.     |                          Descrição                       	| Categoria | Prioridade |
 |----------|------------------------------------------------------------|-----------|------------|
-| RFUN 9.1 | Possibilitar ao usuário inicializar o sistema para sua utilização. | Evidente |Alta  |
+| RFUN 9.1 | Abrir janela para o usuário selecionar o .zip dos aplicativos padrões da Google | Evidente |Alta  |  
+| RFUN 9.2 | Verificar se o .zip escolhido realmente é o correto e se é compatível com a versão do Android do AVD | Oculta |Alta  |
 
 
 **CSU10**- Enviar comandos abd para o AVD
 
 	Ator(es): Usuário
 	Descrição: Neste caso de uso, o usuário deverá ser capaz de enviar linhas de comando para o AVD que está sendo emulado utilizando o Android Debug Bridge (abd).
-	Requisitos Funcionais:
+**Requisitos Funcionais:**
 
 | Ref.     |                          Descrição                       	| Categoria | Prioridade |
 |----------|------------------------------------------------------------|-----------|------------|
@@ -185,12 +192,12 @@ Descrever os perfis de cada interessado envolvido com o sistema.
 **CSU11**- Abrir janela "sobre"
 
 	Ator(es): Usuário
-	Descrição: Neste caso de uso, o usuário inicializa o sistema DroidMetronome
-	Requisitos Funcionais:
+	Descrição: Neste caso de uso, o usuário clica na opção "sobre" para ver detalhes da aplicação
+**Requisitos Funcionais:**
 
 | Ref.     |                          Descrição                       	| Categoria | Prioridade |
 |----------|------------------------------------------------------------|-----------|------------|
-| RFUN 11.1 | Possibilitar ao usuário inicializar o sistema para sua utilização. | Evidente |Alta  |
+| RFUN 11.1 | Abrir janela mostrando detalhes do Avd-launcher | Evidente |Alta  |
 
 4. Requisitos Não-Funcionais
 --------------------------------
