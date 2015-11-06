@@ -201,10 +201,10 @@ Descrever os perfis de cada interessado envolvido com o sistema.
 
 4. Requisitos Não-Funcionais
 --------------------------------
-###### [RNF1] O programa deve ser executado em interface gráfica  
+##### [RNF1] O programa deve ser executado em interface gráfica  
 O programa deverá ser usado apenas em interface gráfica, senão ele mostra a seguinte mensagem "This program needs to be run in GUI mode." e é fechado.
 
-###### [RNF2] Usar pouca quantidade de memória RAM
+##### [RNF2] Usar pouca quantidade de memória RAM
 O programa foi desenvolvido com o foco de resolver o
 problema do grande uso memória do Android Studio
 aberto junto com o emulador, logo o AVD-lancher não
