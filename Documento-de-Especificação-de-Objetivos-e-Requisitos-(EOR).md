@@ -54,8 +54,8 @@ Descrever os perfis de cada interessado envolvido com o sistema.
 
 | Interessado(s)| Descrição|
 |---------------|----------|
-| Desenvolvedor | |
-| Usuário|
+|Programador| Pessoa capacitada e responsável por desenvolver aplicativos android. O que o torna o principal interessado no programa, uma vez que sua solução é agilizar e otimizar o trabalho do programador. |
+|Usuario| Pessoal comum que queira conhecer ou ate mesmo usar o programa|
 
 3. Requisitos Funcionais - (Casos de Uso)
 --------------------------------------------
