@@ -75,9 +75,7 @@ Descrever os perfis de cada interessado envolvido com o sistema.
 **CSU1**- Selecionar AVD's
 
 	Ator(es): Usuário
-
 	Descrição: Neste caso de uso, o usuário poderá escolher qual AVD deseja emular.
-
 	Requisitos Funcionais:
 
 | Ref.     |                          Descrição                       	| Categoria | Prioridade |
@@ -88,9 +86,7 @@ Descrever os perfis de cada interessado envolvido com o sistema.
 **CSU2**- Definir diretório do android SDK
 
 	Ator(es): Usuário
-
 	Descrição: Neste caso de uso, o usuário poderá definir, durante aprimeira execução, qual diretório contém o SDK do android.
-
 	Requisitos Funcionais:
 
 | Ref.     |                          Descrição                       	| Categoria | Prioridade |
@@ -101,9 +97,7 @@ Descrever os perfis de cada interessado envolvido com o sistema.
 **CSU3**- Definir diretório dos AVD's
 
 	Ator(es): Usuário
-
 	Descrição: Neste caso de uso, o usuário poderá definir qual diretório contém os AVD' que poderão ser emulados.
-
 	Requisitos Funcionais:
 
 | Ref.     |                          Descrição                       	| Categoria | Prioridade |
@@ -114,9 +108,7 @@ Descrever os perfis de cada interessado envolvido com o sistema.
 **CSU4**- Usar emulador do android SDK
 
 	Ator(es): Usuário
-
 	Descrição: Neste caso de uso, o usuário inicializa o sistema com base no AVD selecionado previamente.
-
 	Requisitos Funcionais:
 
 | Ref.     |                          Descrição                       	| Categoria | Prioridade |
@@ -127,22 +119,18 @@ Descrever os perfis de cada interessado envolvido com o sistema.
 **CSU5**- Instalar APK
 
 	Ator(es): Usuário
-
 	Descrição: Neste caso de uso, o usuário deverá ser capaz de instalar aplicativos no AVD que está sendo emulado.
-
 	Requisitos Funcionais:
 
 | Ref.     |                          Descrição                       	| Categoria | Prioridade |
-|----------|---------------------------------- -------------------------|-----------|------------|
+|----------|------------------------------------------------------------|-----------|------------|
 | RFUN 5.1 | Possibilitar ao usuário inicializar o sistema para sua utilização. | Evidente |Alta  |
 
 
 **CSU6**- Desinstalar APK
 
 	Ator(es): Usuário
-
 	Descrição: Neste caso de uso, o usuário deverá ser capaz de desinstalar aplicativos no AVD que está sendo emulado.
-
 	Requisitos Funcionais:
 
 | Ref.     |                          Descrição                       	| Categoria | Prioridade |
@@ -153,9 +141,7 @@ Descrever os perfis de cada interessado envolvido com o sistema.
 **CSU7**- Upload de arquivos para o AVD
 
 	Ator(es): Usuário
-
 	Descrição: Neste caso de uso, o usuário deverá ser capaz de enviar arquivos para o AVD que está sendo emulado.
-
 	Requisitos Funcionais:
 
 | Ref.     |                          Descrição                       	| Categoria | Prioridade |
@@ -166,9 +152,7 @@ Descrever os perfis de cada interessado envolvido com o sistema.
 **CSU8**- Download de arquivos do AVD
 
 	Ator(es): Usuário
-
 	Descrição: Neste caso de uso, o usuário deverá ser capaz de baixar arquivos do AVD que está sendo emulado.
-
 	Requisitos Funcionais:
 
 | Ref.     |                          Descrição                       	| Categoria | Prioridade |
@@ -179,9 +163,7 @@ Descrever os perfis de cada interessado envolvido com o sistema.
 **CSU9**- Instalar aplicativos google
 
 	Ator(es): Usuário
-
 	Descrição: Neste caso de uso, o usuário deverá ser capaz de instalar os aplicativos padrões da google no AVD que está sendo emulado.
-
 	Requisitos Funcionais:
 
 | Ref.     |                          Descrição                       	| Categoria | Prioridade |
@@ -192,9 +174,7 @@ Descrever os perfis de cada interessado envolvido com o sistema.
 **CSU10**- Enviar comandos abd para o AVD
 
 	Ator(es): Usuário
-
 	Descrição: Neste caso de uso, o usuário deverá ser capaz de enviar linhas de comando para o AVD que está sendo emulado utilizando o Android Debug Bridge (abd).
-
 	Requisitos Funcionais:
 
 | Ref.     |                          Descrição                       	| Categoria | Prioridade |
@@ -205,9 +185,7 @@ Descrever os perfis de cada interessado envolvido com o sistema.
 **CSU11**- Abrir janela "sobre"
 
 	Ator(es): Usuário
-
 	Descrição: Neste caso de uso, o usuário inicializa o sistema DroidMetronome
-
 	Requisitos Funcionais:
 
 | Ref.     |                          Descrição                       	| Categoria | Prioridade |
