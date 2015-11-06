@@ -55,9 +55,10 @@ Os desenvolvedores na plataforma android tem um pequeno problema em ver suas apl
 
 Descrever os perfis de cada interessado envolvido com o sistema.
 
-| Interessado(s) 	| Descrição 	|
-|:----------------:	|---------	|
-| Nome do perfil do interessado. Por exemplo: (cliente, atendente, vendedor, gerente comercial, etc.) | Descrever o perfil do interessado e como se espera que seja sua interação com o sistema direta ou indiretamente. Por exemplo, o vendedor da loja é a pessoa que atende os clientes e registra as vendas que são feitas. |
+| Interessado(s)| Descrição|
+|---------------|----------|
+| Desenvolvedor | |
+| Usuário|
 
 ## 3. Requisitos Funcionais - (Casos de Uso)
 --------------------------------------------
@@ -68,11 +69,9 @@ Descrever os perfis de cada interessado envolvido com o sistema.
 ## 5. Requisitos Futuros (RFUT)
 ---------------------------------
 
-Este espaço é reservado para o surgimento de futuros requisitos.
-
-| Ref.|   Descrição | Caso de Uso |
-|-------|------------|---------------|
-|  | |   |
+| Ref.| Descrição | Caso de Uso |
+|-----|-----------|-------------|
+||||
 
 ## 6. Referências cruzadas complementares
 ---------------------------------------------
