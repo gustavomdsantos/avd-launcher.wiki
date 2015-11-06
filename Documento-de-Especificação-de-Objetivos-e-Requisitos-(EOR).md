@@ -1,10 +1,9 @@
-DroidMetronome
+Documento de Especificação de Objetivos e Requisitos (EOR)
 ===================
 
 Índice Analítico
 -----------------
 
-Incluir índice de conteúdo do documento que estiver sendo elaborado
 * 1. [Introdução](#1-introdução)
     * 1.1 [Objetivos](#11-objetivos)
     * 1.2 [Público Alvo](#12-público-alvo)
