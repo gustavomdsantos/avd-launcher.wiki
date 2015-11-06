@@ -19,7 +19,7 @@ Documento de Especificação de Objetivos e Requisitos (EOR)
 
 1. Introdução
 -------------
-Este é um documento que tem por objetivo especificar os vários tipos de requistos referentes ao software AVD-Launcher, bem como fornecer informações referentes ao público-alvo e os casos de uso elaborados. 
+Este é um documento que tem por objetivo especificar os vários tipos de requistos referentes ao software AVD-Launcher, bem como fornecer informações referentes ao público-alvo e os casos de uso elaborados.
 
 ### 1.1 Objetivos
 Este documento tem os seguintes objetivos:
@@ -214,6 +214,16 @@ Descrever os perfis de cada interessado envolvido com o sistema.
 |----------|------------------------------------------------------------|-----------|------------|
 | RFUN 11.1 | Possibilitar ao usuário inicializar o sistema para sua utilização. | Evidente |Alta  |
 
+4. Requisitos Não-Funcionais
+--------------------------------
+###### [RNF1] O programa deve ser executado em interface gráfica  
+O programa deverá ser usado apenas em interface gráfica, senão ele mostra a seguinte mensagem "This program needs to be run in GUI mode." e é fechado.
+
+###### [RNF2] Usar pouca quantidade de memória RAM
+O programa foi desenvolvido com o foco de resolver o
+problema do grande uso memória do Android Studio
+aberto junto com o emulador, logo o AVD-lancher não
+deve usar uma grande quantidade de memória RAM.
 
 5. Requisitos Futuros (RFUT)
 ---------------------------------
@@ -243,4 +253,3 @@ Nesta seção são colocadas algumas referências cruzadas que podem ajudar o ra
 |---------------------|--------------------------|
 | Colocar a identificação do requisito funcional |
 Colocar a origem do caso de uso. Pode ser uma entrevista, um questionário, ou outra técnica  qualquer de elicitação de requisito aplicada. |
-
