@@ -63,8 +63,158 @@ Descrever os perfis de cada interessado envolvido com o sistema.
 ## 3. Requisitos Funcionais - (Casos de Uso)
 --------------------------------------------
 
-## 4. Requisitos Não-Funcionais
----------------------------------
+### 3.1 Diagramas de Caso de Uso e Lista de casos de uso
+
+![](https://raw.githubusercontent.com/gustavosotnas/avd-launcher/master/assets/diagrams/avd-launcher_use_case_diagram.png)
+
+| Cor | Descrição |
+|-----|-----------|
+|Cinza|já implementado
+|Vermelha|á implementar
+
+### 3.2 Descrição de Casos de Uso
+
+**CSU1**- Selecionar AVD's
+
+	Ator(es): Usuário
+
+	Descrição: Neste caso de uso, o usuário inicializa o sistema DroidMetronome
+
+	Requisitos Funcionais:
+
+| Ref.     |                          Descrição                       	| Categoria | Prioridade |
+|-------|----------------------------------------------------------|---------------|---------------|
+| RFUN 1.1 | Possibilitar ao usuário inicializar o sistema para sua utilização. | Evidente |Alta  |
+
+
+**CSU2**- Definir diretório do android SDK
+
+	Ator(es): Usuário
+
+	Descrição: Neste caso de uso, o usuário inicializa o sistema DroidMetronome
+
+	Requisitos Funcionais:
+
+| Ref.     |                          Descrição                       	| Categoria | Prioridade |
+|-------|----------------------------------------------------------|---------------|---------------|
+| RFUN 1.1 | Possibilitar ao usuário inicializar o sistema para sua utilização. | Evidente |Alta  |
+
+
+**CSU3**- Definir diretório dos AVD's
+
+	Ator(es): Usuário
+
+	Descrição: Neste caso de uso, o usuário inicializa o sistema DroidMetronome
+
+	Requisitos Funcionais:
+
+| Ref.     |                          Descrição                       	| Categoria | Prioridade |
+|-------|----------------------------------------------------------|---------------|---------------|
+| RFUN 1.1 | Possibilitar ao usuário inicializar o sistema para sua utilização. | Evidente |Alta  |
+
+
+**CSU4**- Usar emulador do android SDK
+
+	Ator(es): Usuário
+
+	Descrição: Neste caso de uso, o usuário inicializa o sistema DroidMetronome
+
+	Requisitos Funcionais:
+
+| Ref.     |                          Descrição                       	| Categoria | Prioridade |
+|-------|----------------------------------------------------------|---------------|---------------|
+| RFUN 1.1 | Possibilitar ao usuário inicializar o sistema para sua utilização. | Evidente |Alta  |
+
+
+**CSU5**- Instalar APK
+
+	Ator(es): Usuário
+
+	Descrição: Neste caso de uso, o usuário inicializa o sistema DroidMetronome
+
+	Requisitos Funcionais:
+
+| Ref.     |                          Descrição                       	| Categoria | Prioridade |
+|-------|----------------------------------------------------------|---------------|---------------|
+| RFUN 1.1 | Possibilitar ao usuário inicializar o sistema para sua utilização. | Evidente |Alta  |
+
+
+**CSU6**- Desinstalar APK
+
+	Ator(es): Usuário
+
+	Descrição: Neste caso de uso, o usuário inicializa o sistema DroidMetronome
+
+	Requisitos Funcionais:
+
+| Ref.     |                          Descrição                       	| Categoria | Prioridade |
+|-------|----------------------------------------------------------|---------------|---------------|
+| RFUN 1.1 | Possibilitar ao usuário inicializar o sistema para sua utilização. | Evidente |Alta  |
+
+
+**CSU7**- Upload de arquivos para o AVD
+
+	Ator(es): Usuário
+
+	Descrição: Neste caso de uso, o usuário inicializa o sistema DroidMetronome
+
+	Requisitos Funcionais:
+
+| Ref.     |                          Descrição                       	| Categoria | Prioridade |
+|-------|----------------------------------------------------------|---------------|---------------|
+| RFUN 1.1 | Possibilitar ao usuário inicializar o sistema para sua utilização. | Evidente |Alta  |
+
+
+**CSU8**- Download de arquivos do AVD
+
+	Ator(es): Usuário
+
+	Descrição: Neste caso de uso, o usuário inicializa o sistema DroidMetronome
+
+	Requisitos Funcionais:
+
+| Ref.     |                          Descrição                       	| Categoria | Prioridade |
+|-------|----------------------------------------------------------|---------------|---------------|
+| RFUN 1.1 | Possibilitar ao usuário inicializar o sistema para sua utilização. | Evidente |Alta  |
+
+
+**CSU9**- Instalar aplicativos google
+
+	Ator(es): Usuário
+
+	Descrição: Neste caso de uso, o usuário inicializa o sistema DroidMetronome
+
+	Requisitos Funcionais:
+
+| Ref.     |                          Descrição                       	| Categoria | Prioridade |
+|-------|----------------------------------------------------------|---------------|---------------|
+| RFUN 1.1 | Possibilitar ao usuário inicializar o sistema para sua utilização. | Evidente |Alta  |
+
+
+**CSU10**- Enviar comandos abd para o AVD
+
+	Ator(es): Usuário
+
+	Descrição: Neste caso de uso, o usuário inicializa o sistema DroidMetronome
+
+	Requisitos Funcionais:
+
+| Ref.     |                          Descrição                       	| Categoria | Prioridade |
+|-------|----------------------------------------------------------|---------------|---------------|
+| RFUN 1.1 | Possibilitar ao usuário inicializar o sistema para sua utilização. | Evidente |Alta  |
+
+
+**CSU11**- Abrir janela "sobre"
+
+	Ator(es): Usuário
+
+	Descrição: Neste caso de uso, o usuário inicializa o sistema DroidMetronome
+
+	Requisitos Funcionais:
+
+| Ref.     |                          Descrição                       	| Categoria | Prioridade |
+|-------|----------------------------------------------------------|---------------|---------------|
+| RFUN 1.1 | Possibilitar ao usuário inicializar o sistema para sua utilização. | Evidente |Alta  |
 
 ## 5. Requisitos Futuros (RFUT)
 ---------------------------------
