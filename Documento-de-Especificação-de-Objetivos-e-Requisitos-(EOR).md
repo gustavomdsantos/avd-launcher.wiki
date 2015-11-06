@@ -14,9 +14,8 @@ Documento de Especificação de Objetivos e Requisitos (EOR)
     * 2.3 [Descrição dos interessados do sistema](#23-descrição-dos-interessados-do-sistema)
 * 3. [Requisitos Funcionais - (Casos de Uso)](#3-Requisitos-Funcionais - (Casos de Uso))
 * 4. [Requisitos Não-Funcioniais](#4-Requisitos-Não-Funcionais)
-* 5. [Requisitos Futuros (RFUT)](#5-requisitos-futuros-rfut)
+* 5. [Requisitos Futuros (RFUT)](#5-requisitos-futuros-RFUT)
 * 6. [Referências cruzadas complementares](#6-referências-cruzadas-complementares)
-* 7. [Bibliografia](#7-bibliografia)
 
 1. Introdução
 -------------
@@ -36,6 +35,7 @@ AVD: Android Virtual Device
 CS: Caso de Uso
 RFUN: Requisito Funcional
 RNFUN: Requisito não funcional
+RFUT: Requisito futuro
 
 2. Descrição do problema e do sistema
 -----------------------------------------
@@ -81,7 +81,7 @@ Descrever os perfis de cada interessado envolvido com o sistema.
 	Requisitos Funcionais:
 
 | Ref.     |                          Descrição                       	| Categoria | Prioridade |
-|-------|----------------------------------------------------------|---------------|---------------|
+|----------|------------------------------------------------------------|---------------|--------|
 | RFUN 1.1 | Possibilitar ao usuário inicializar o sistema para sua utilização. | Evidente |Alta  |
 
 
@@ -94,7 +94,7 @@ Descrever os perfis de cada interessado envolvido com o sistema.
 	Requisitos Funcionais:
 
 | Ref.     |                          Descrição                       	| Categoria | Prioridade |
-|-------|----------------------------------------------------------|---------------|---------------|
+|----------|------------------------------------------------------------|-----------|------------|
 | RFUN 2.1 | Possibilitar ao usuário inicializar o sistema para sua utilização. | Evidente |Alta  |
 
 
@@ -107,7 +107,7 @@ Descrever os perfis de cada interessado envolvido com o sistema.
 	Requisitos Funcionais:
 
 | Ref.     |                          Descrição                       	| Categoria | Prioridade |
-|-------|----------------------------------------------------------|---------------|---------------|
+|----------|------------------------------------------------------------|-----------|------------|
 | RFUN 3.1 | Possibilitar ao usuário inicializar o sistema para sua utilização. | Evidente |Alta  |
 
 
@@ -120,7 +120,7 @@ Descrever os perfis de cada interessado envolvido com o sistema.
 	Requisitos Funcionais:
 
 | Ref.     |                          Descrição                       	| Categoria | Prioridade |
-|-------|----------------------------------------------------------|---------------|---------------|
+|----------|------------------------------------------------------------|-----------|------------|
 | RFUN 4.1 | Possibilitar ao usuário inicializar o sistema para sua utilização. | Evidente |Alta  |
 
 
@@ -133,7 +133,7 @@ Descrever os perfis de cada interessado envolvido com o sistema.
 	Requisitos Funcionais:
 
 | Ref.     |                          Descrição                       	| Categoria | Prioridade |
-|-------|----------------------------------------------------------|---------------|---------------|
+|----------|---------------------------------- -------------------------|-----------|------------|
 | RFUN 5.1 | Possibilitar ao usuário inicializar o sistema para sua utilização. | Evidente |Alta  |
 
 
@@ -146,7 +146,7 @@ Descrever os perfis de cada interessado envolvido com o sistema.
 	Requisitos Funcionais:
 
 | Ref.     |                          Descrição                       	| Categoria | Prioridade |
-|-------|----------------------------------------------------------|---------------|---------------|
+|----------|------------------------------------------------------------|-----------|------------|
 | RFUN 6.1 | Possibilitar ao usuário inicializar o sistema para sua utilização. | Evidente |Alta  |
 
 
@@ -159,7 +159,7 @@ Descrever os perfis de cada interessado envolvido com o sistema.
 	Requisitos Funcionais:
 
 | Ref.     |                          Descrição                       	| Categoria | Prioridade |
-|-------|----------------------------------------------------------|---------------|---------------|
+|----------|------------------------------------------------------------|-----------|------------|
 | RFUN 7.1 | Possibilitar ao usuário inicializar o sistema para sua utilização. | Evidente |Alta  |
 
 
@@ -172,7 +172,7 @@ Descrever os perfis de cada interessado envolvido com o sistema.
 	Requisitos Funcionais:
 
 | Ref.     |                          Descrição                       	| Categoria | Prioridade |
-|-------|----------------------------------------------------------|---------------|---------------|
+|----------|------------------------------------------------------------|-----------|------------|
 | RFUN 8.1 | Possibilitar ao usuário inicializar o sistema para sua utilização. | Evidente |Alta  |
 
 
@@ -185,7 +185,7 @@ Descrever os perfis de cada interessado envolvido com o sistema.
 	Requisitos Funcionais:
 
 | Ref.     |                          Descrição                       	| Categoria | Prioridade |
-|-------|----------------------------------------------------------|---------------|---------------|
+|----------|------------------------------------------------------------|-----------|------------|
 | RFUN 9.1 | Possibilitar ao usuário inicializar o sistema para sua utilização. | Evidente |Alta  |
 
 
@@ -198,7 +198,7 @@ Descrever os perfis de cada interessado envolvido com o sistema.
 	Requisitos Funcionais:
 
 | Ref.     |                          Descrição                       	| Categoria | Prioridade |
-|-------|----------------------------------------------------------|---------------|---------------|
+|----------|------------------------------------------------------------|-----------|------------|
 | RFUN 10.1 | Possibilitar ao usuário inicializar o sistema para sua utilização. | Evidente |Alta  |
 
 
@@ -211,7 +211,7 @@ Descrever os perfis de cada interessado envolvido com o sistema.
 	Requisitos Funcionais:
 
 | Ref.     |                          Descrição                       	| Categoria | Prioridade |
-|-------|----------------------------------------------------------|---------------|---------------|
+|----------|------------------------------------------------------------|-----------|------------|
 | RFUN 11.1 | Possibilitar ao usuário inicializar o sistema para sua utilização. | Evidente |Alta  |
 
 
@@ -244,8 +244,3 @@ Nesta seção são colocadas algumas referências cruzadas que podem ajudar o ra
 | Colocar a identificação do requisito funcional |
 Colocar a origem do caso de uso. Pode ser uma entrevista, um questionário, ou outra técnica  qualquer de elicitação de requisito aplicada. |
 
-7. Bibliografia
----------------------------------------------
-
-[1] Ronaldo Lopes de Oliveira, EOR – Modelo de Documento de Especificação de Objetivos e Requisitos de Software, Versão 2.0, abril de 2014.
-Meta-Modelo usado como guia para definição do formato e conteúdo deste documento.
