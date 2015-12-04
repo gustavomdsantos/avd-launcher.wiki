@@ -39,14 +39,20 @@ Para cada classe significativa no pacote, inclua o respectivo nome, uma breve de
 [Para cada camada, inclua uma subseção com o respectivo nome, uma lista dos subsistemas localizados na camada e um diagrama de componentes.]
 
 ##7. Visão de Processos
-[Esta seção descreve a decomposição do sistema em processos leves (threads simples de controle) e processos pesados (agrupamentos de processos leves). Organize a seção em grupos de processos que se comunicam ou interagem. Descreva os modos principais de comunicação entre processos, como transmissão de mensagens e interrupções.]
-
+Os modos principais de comunicações entre os processos temos o YAD, ADB e o Android SDK Emulator. Nos quais disponibiliza as interfaces para a comunicação do AVD Launcher com a GUI, Smartphone emulado e o produto executável do aplicativo a ser emulado.
 ##8. Visão de Implantação
-Existe a classe "control" que faz definições de como sera a interaçao com a arquitetura dos computadores que iram execurtar o  AVD Launcher, no qual executa tanto na arquitetura 32bt como 64bt, utiliza o terminal do linuz para execução de seus scripts, bem como outras configurações que são necessarias no hardware para que a execuçao ocorra de forma satisfatória.
+A classe "control" que faz definições de como sera a interação com a arquitetura dos computadores que irão executar o  AVD Launcher, no qual executa tanto na arquitetura 32bt como 64bt, utiliza a ferramenta [Quick DEB Builder](https://github.com/gustavosotnas/quick-deb-builder) para o empacotamento e implantação do sistema, bem como outras configurações que são necessárias no hardware para que a execução ocorra de forma satisfatória.
 
 ##9. Tamanho e Desempenho
-[Uma descrição das principais características de dimensionamento do software que têm um impacto na arquitetura, bem como as restrições do desempenho desejado.]
+Tendo 53.7Kb de tamanho, sendo que instalado possui tamanho de 92Kb. Possuindo desempenho superior comparado ao emulador do android studio, tornando a emulação mais fluida.
+
+|Sistema|Consumo de Mémoria RAM|
+|-------|----------------------|
+|Android Studio|1 Gb|
+|AVD Launcher|1 mb |
 
 ###10. Qualidade
-[Uma descrição de como a arquitetura do software contribui para todos os recursos (exceto a funcionalidade) do sistema: extensibilidade, confiabilidade, portabilidade e assim por diante. Se essas características tiverem significado especial, como, por exemplo, implicações de proteção, segurança ou privacidade, elas devem ser claramente delineadas.]
-
+Extensibilidade: Fácil integração com outras ferramentas, bem como o ADB.
+Confiabilidade: Reproduz uma emulação de acordo com o código, gerando uma execução fidedigna. 
+Portabilidade: Funcionamento nos sistemas operacionais Linux e MAC.
+Legibilidade: Os comandos dos scripts do sistema esta bem documentado e identado, facilitando a leitura dos próprios, tornando mais fácil sua compreensão tendo os usuários conhecimento sobre a linguagem shell.
