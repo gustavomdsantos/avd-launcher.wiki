@@ -11,8 +11,9 @@ Este documento apresenta uma visão geral abrangente da arquitetura do sistema e
 Este documento de Arquitetura de Software se aplica ao sistema [AVD Launcher versão 1.0](https://github.com/gustavosotnas/avd-launcher/releases/tag/v1.0).
 
 ### 1.3 Definições, Acrônimos e Abreviações
-* **MVC**: *Model-View-Controller*, estilo arquitetural que faz
-Demais definições, juntamente com os termos, acrônimos e abreviações necessárias à adequada interpretação e entendimento deste documento podem ser encontradas na [seção 1.1 do Documento de Visão do Projeto](https://github.com/gustavosotnas/avd-launcher/wiki/Documento%20de%20Vis%C3%A3o#11-defini%C3%A7%C3%B5es-acr%C3%B4nimos-e-abrevia%C3%A7%C3%B5es).
+* **MVC** (*Model-View-Controller*): estilo arquitetural que tem como objetivo separar a representação da informação com a interação do usuário. Sendo o *Model* ou Modelo, responsável pelos dados da aplicação, negócios, lógica e funções, a *View* ou Visão, é qualquer saída de dados, interface de usuário, etc, e o *Controller* ou Controle faz a mediação dos dados da entrada, qual *model* usar, quais pedidos a realizar para o *model*, qual será a combinação de *View* para retornar, por exemplo.
+
+* Demais definições, juntamente com os termos, acrônimos e abreviações necessárias à adequada interpretação e entendimento deste documento podem ser encontradas na [seção 1.1 do Documento de Visão do Projeto](https://github.com/gustavosotnas/avd-launcher/wiki/Documento%20de%20Vis%C3%A3o#11-defini%C3%A7%C3%B5es-acr%C3%B4nimos-e-abrevia%C3%A7%C3%B5es).
 
 ### 1.4 Referências
 * Template de Documento de Arquitetura de Software do projeto DroidMetronome (baseado no do RUP): https://github.com/gabrielaimeeg/DroidMetronome/wiki/TEMPLATE%20Documento%20de%20Arquitetura%20de%20Software
@@ -55,13 +56,13 @@ A seguir está o Diagrama de Componentes do AVD Launcher, mostrando sua divisão
 ![](https://raw.githubusercontent.com/gustavosotnas/avd-launcher/master/assets/diagrams/avd-launcher_components_diagram.png)
 
 ###5.2 Pacotes de Design Significativos do Ponto de Vista da Arquitetura
-* **/usr/bin/avd-launcher**: *DESCRIÇÃO*
-* **/usr/share...**
+* **/usr/bin/avd-launcher**: Neste arquivo (avd-launcher) realiza o comando para o programa entra no diretório em que se encontra o executável, e realiza a execução por meio do comando "./"
+* **/usr/share...**: 
 
-##8. Visão de Implantação
+##6. Visão de Implantação
 A classe "control" que faz definições de como sera a interação com a arquitetura dos computadores que irão executar o  AVD Launcher, no qual executa tanto na arquitetura 32bt como 64bt, utiliza a ferramenta [Quick DEB Builder](https://github.com/gustavosotnas/quick-deb-builder) para o empacotamento e implantação do sistema, bem como outras configurações que são necessárias no hardware para que a execução ocorra de forma satisfatória.
 
-##9. Tamanho e Desempenho
+##7. Tamanho e Desempenho
 Tendo 53.7Kb de tamanho, sendo que instalado possui tamanho de 92Kb. Possuindo desempenho superior comparado ao emulador do android studio, tornando a emulação mais fluida.
 
 |Sistema|Consumo de Mémoria RAM|
@@ -69,7 +70,7 @@ Tendo 53.7Kb de tamanho, sendo que instalado possui tamanho de 92Kb. Possuindo d
 |Android Studio|1 Gb|
 |AVD Launcher|1 mb |
 
-##10. Qualidade
+##8. Qualidade
 Extensibilidade: Fácil integração com outras ferramentas, bem como o ADB.
 Confiabilidade: Reproduz uma emulação de acordo com o código, gerando uma execução fidedigna.
 Portabilidade: Funcionamento nos sistemas operacionais Linux e MAC.
