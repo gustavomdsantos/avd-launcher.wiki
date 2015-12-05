@@ -39,8 +39,7 @@ A arquitetura do AVD Launcher é baseada em componentes e seu código fonte foi 
 
 4. Visão de Casos de Uso
 ------------------------
-Abaixo estão relacionadas as funcionalidades do AVD Launcher, sendo os casos de uso **em vermelho** funcionalidades que serão implementadas completamente pelo grupo de Leitura de Software do semestre 2015/2.
-
+Abaixo estão relacionadas as funcionalidades do AVD Launcher, sendo os casos de uso **em vermelho** funcionalidades que serão implementadas completamente pelo grupo de Leitura de Software do semestre 2015/2.   
 ![](https://raw.githubusercontent.com/gustavosotnas/avd-launcher/master/assets/diagrams/avd-launcher_use_case_diagram.png)
 
 ### 4.1 Realizações de Casos de Uso / Processos
@@ -52,25 +51,15 @@ Podemos ver o funcionamento do sistema através do Diagrama de Atividade a segui
 -------------------------------
 A seguir está o Diagrama de Componentes do AVD Launcher, mostrando sua divisão de componentes em scripts *.sh* e relacionamentos entre eles.
 
+###5.1 Visão Geral
 ![](https://raw.githubusercontent.com/gustavosotnas/avd-launcher/master/assets/diagrams/avd-launcher_components_diagram.png)
 
-###5.1 Visão Geral
-*[Esta subseção descreve toda a decomposição do modelo de design em termos de camadas e de hierarquia de pacotes.]*
-
 ###5.2 Pacotes de Design Significativos do Ponto de Vista da Arquitetura
-
 * **/usr/bin/avd-launcher**: *DESCRIÇÃO*
 * **/usr/share...**
 
-[Para cada pacote significativo, inclua uma subseção com o respectivo nome, uma breve descrição e um diagrama com todos os pacotes e classes significativos nele contidos.
-Para cada classe significativa no pacote, inclua o respectivo nome, uma breve descrição e, opcionalmente, uma descrição de algumas de suas responsabilidades, operações e atributos mais importantes.]
-
 ##8. Visão de Implantação
 A classe "control" que faz definições de como sera a interação com a arquitetura dos computadores que irão executar o  AVD Launcher, no qual executa tanto na arquitetura 32bt como 64bt, utiliza a ferramenta [Quick DEB Builder](https://github.com/gustavosotnas/quick-deb-builder) para o empacotamento e implantação do sistema, bem como outras configurações que são necessárias no hardware para que a execução ocorra de forma satisfatória.
-
-A seguir, o Diagrama de Implantação do AVD Launcher:
-
-[*LINKAR DIAGRAMA DO REPOSITORIO AQUI*]
 
 ##9. Tamanho e Desempenho
 Tendo 53.7Kb de tamanho, sendo que instalado possui tamanho de 92Kb. Possuindo desempenho superior comparado ao emulador do android studio, tornando a emulação mais fluida.
@@ -80,7 +69,7 @@ Tendo 53.7Kb de tamanho, sendo que instalado possui tamanho de 92Kb. Possuindo d
 |Android Studio|1 Gb|
 |AVD Launcher|1 mb |
 
-###10. Qualidade
+##10. Qualidade
 Extensibilidade: Fácil integração com outras ferramentas, bem como o ADB.
 Confiabilidade: Reproduz uma emulação de acordo com o código, gerando uma execução fidedigna.
 Portabilidade: Funcionamento nos sistemas operacionais Linux e MAC.
