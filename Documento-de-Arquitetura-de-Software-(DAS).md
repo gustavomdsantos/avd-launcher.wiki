@@ -57,7 +57,9 @@ A seguir está o Diagrama de Componentes do AVD Launcher, mostrando sua divisão
 
 ###5.2 Pacotes de Design Significativos do Ponto de Vista da Arquitetura
 * **/usr/bin/avd-launcher**: Neste arquivo (avd-launcher) realiza o comando para o programa entra no diretório em que se encontra o executável, e realiza a execução por meio do comando "./"
-* **/usr/share...**: 
+* **/usr/share...**:
+  * *avd-launcher-helper.sh*: Este arquivo possui as funções responsáveis pelo interfaceamento com o usuário, ou seja, representa a *View* do Model-View-Controller, desde a apresentação da versão do aplicativo e sua descrição até o encerramento do programa.
+  * *avd-launcher.sh*: Este arquivo possui as funções responsáveis pelas tomadas de decisões dentro do projeto e pela verificação do tipo do comportamento que o sistema apresenta(localização das pastas, se a aplicação está sendo utilizado em interface gráfica, definição de diretório, etc.), logo representa o *Controller* da aplicação.  
 
 ##6. Visão de Implantação
 A classe "control" que faz definições de como sera a interação com a arquitetura dos computadores que irão executar o  AVD Launcher, no qual executa tanto na arquitetura 32bt como 64bt, utiliza a ferramenta [Quick DEB Builder](https://github.com/gustavosotnas/quick-deb-builder) para o empacotamento e implantação do sistema, bem como outras configurações que são necessárias no hardware para que a execução ocorra de forma satisfatória.
