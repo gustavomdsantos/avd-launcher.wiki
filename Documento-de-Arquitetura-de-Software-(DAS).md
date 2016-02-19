@@ -52,7 +52,7 @@ A implementação foi feita no padrão "*Model-View-Controller*", com o padrão 
 A seguir está o Diagrama de Classes do AVD Launcher, mostrando sua divisão "*Model-View-Controller*" em scripts *.sh* e relacionamentos entre eles.
 
 ###5.1 Visão Geral
-![Diagrama de Componentes AVD Launcher](https://raw.githubusercontent.com/gustavosotnas/avd-launcher/master/assets/diagrams/avd-launcher_components_diagram.png)
+![Diagrama de Classes AVD Launcher](https://raw.githubusercontent.com/gustavosotnas/avd-launcher/master/assets/diagrams/avd-launcher_class_diagram.png)
 
 ###5.2 Pacotes de Design Significativos do Ponto de Vista da Arquitetura
 * **[`/usr/bin/avd-launcher`](https://github.com/gustavosotnas/avd-launcher/blob/v1.0.1/avd-launcher/usr/bin/avd-launcher)**: Neste script de inicialização é obtido os parâmetros de linha de comando passados pelo usuário para encaminhar para o executável principal, que se encontra no caminho de pasta `./../usr/share/avd-launcher`.
