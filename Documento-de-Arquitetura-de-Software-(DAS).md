@@ -37,13 +37,13 @@ A arquitetura do AVD Launcher é baseada em componentes e seu código fonte foi 
 
 4. Visão de Casos de Uso
 ------------------------
-Abaixo estão relacionadas as funcionalidades do AVD Launcher, sendo os casos de uso **em vermelho** funcionalidades que serão implementadas posteriormente em alguma próxima versão do sistema e [ainda não foi implementada completamente](https://github.com/gustavosotnas/avd-launcher/issues/8).   
-![Diagrama de Casos de Uso AVD Launcher](https://raw.githubusercontent.com/gustavosotnas/avd-launcher/master/assets/diagrams/avd-launcher_use_case_diagram.png)
+Abaixo estão relacionadas as funcionalidades do AVD Launcher, sendo os casos de uso **em vermelho** funcionalidades que serão implementadas posteriormente em alguma próxima versão do sistema e [ainda não foi implementada completamente](https://github.com/gustavosotnas/avd-launcher/issues/8).
+![Diagrama de Casos de Uso AVD Launcher](./assets/diagrams/avd-launcher_use_case_diagram.png)
 
 ### 4.1 Realizações de Casos de Uso / Processos
 Podemos ver o funcionamento do sistema através do Diagrama de Atividade a seguir:
 
-![Diagram de Atividade AVD Launcher](https://raw.githubusercontent.com/gustavosotnas/avd-launcher/master/assets/diagrams/avd-launcher_activity_diagram.png)
+![Diagram de Atividade AVD Launcher](./assets/diagrams/avd-launcher_activity_diagram.png)
 
 5. Visão Lógica / Implementação
 -------------------------------
@@ -52,7 +52,7 @@ A implementação foi feita no padrão "*Model-View-Controller*", com o padrão 
 A seguir está o Diagrama de Classes do AVD Launcher, mostrando sua divisão "*Model-View-Controller*" em scripts *.sh* e relacionamentos entre eles.
 
 ###5.1 Visão Geral
-![Diagrama de Classes AVD Launcher](https://raw.githubusercontent.com/gustavosotnas/avd-launcher/master/assets/diagrams/avd-launcher_class_diagram.png)
+![Diagrama de Classes AVD Launcher](./assets/diagrams/avd-launcher_class_diagram.png)
 
 ###5.2 Pacotes de Design Significativos do Ponto de Vista da Arquitetura
 * **[`/usr/bin/avd-launcher`](https://github.com/gustavosotnas/avd-launcher/blob/v1.0.1/avd-launcher/usr/bin/avd-launcher)**: Neste script de inicialização é obtido os parâmetros de linha de comando passados pelo usuário para encaminhar para o executável principal, que se encontra no caminho de pasta `./../usr/share/avd-launcher`.
@@ -63,7 +63,7 @@ A seguir está o Diagrama de Classes do AVD Launcher, mostrando sua divisão "*M
 ##6. Visão de Implantação
 O AVD Launcher é distribuido na forma de [pacotes .deb](https://en.wikipedia.org/wiki/Deb_%28file_format%29) instaláveis. O arquivo [`control`](https://github.com/gustavosotnas/avd-launcher/blob/v1.0.1/avd-launcher/DEBIAN/control) dentro da pasta `DEBIAN` no repositório do código fonte, traz definições de forma será feita a implantação do pacote de acordo com a arquitetura dos computadores que irão executar o AVD Launcher (no qual executa tanto na arquitetura 32-bit quanto 64-bit), bem como as dependências necessárias para que a execução do aplicativo ocorra de forma satisfatória, entre outras coisas. O AVD Launcher utiliza a ferramenta [Quick DEB Builder](https://github.com/gustavosotnas/quick-deb-builder) para o empacotamento do pacote .deb e implantação do sistema. O diagrama de implantação segue aprensentado abaixo:
 
-![Diagrama de implantação AVD Launcher](https://raw.githubusercontent.com/gustavosotnas/avd-launcher/master/assets/diagrams/avd-launcher_deployment_diagram.png)
+![Diagrama de implantação AVD Launcher](./assets/diagrams/avd-launcher_deployment_diagram.png)
 
 ##7. Tamanho e Desempenho
 Tendo 53.7KB de tamanho, sendo que instalado possui tamanho de 92Kb, o AVD Launcher possuindo desempenho superior em tempo de execução, comparado ao aplicativo semelhante a ele ([Genymotion](https://www.genymotion.com)) e ao lançador de AVDs do Android Studio, proporcionando assim, para o usuário de AVDs, a emulação mais fluida.

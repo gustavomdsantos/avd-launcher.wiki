@@ -13,9 +13,10 @@ Documento de Especificação de Objetivos e Requisitos (EOR)
     * 2.2 [Domínio do problema e contexto de sua aplicação](#22-domínio-do-problema-e-contexto-de-sua-aplicação)
     * 2.3 [Descrição dos interessados do sistema](#23-descrição-dos-interessados-do-sistema)
 * 3. [Requisitos Funcionais (Casos de Uso)](#3-requisitos-funcionais-(casos-de-uso))
-* 4. [Requisitos Não-Funcionais](#4-requisitos-não-funcionais) 
+* 4. [Requisitos Não-Funcionais](#4-requisitos-não-funcionais)
 
- 1. Introdução
+
+1. Introdução
 -------------
 Este é um documento que tem por objetivo especificar os vários tipos de requisitos referentes ao software AVD-Launcher, bem como fornecer informações referentes ao público-alvo e os casos de uso elaborados.
 
@@ -40,7 +41,7 @@ RFUT: Requisito futuro
 
 ### 2.1 Identificação e missão do Sistema
 
-O sistema nomeado de AVD-Launcher tem como objetivo facilitar o trabalho dos desenvolvedores em plataforma Android, que utilizam da IDE chamada de Android Studio para codificar e visualizar o resultado das suas aplicações.                                                                                     
+O sistema nomeado de AVD-Launcher tem como objetivo facilitar o trabalho dos desenvolvedores em plataforma Android, que utilizam da IDE chamada de Android Studio para codificar e visualizar o resultado das suas aplicações.
 
 ### 2.2 Domínio do problema e contexto de sua aplicação
 
@@ -58,7 +59,7 @@ Os desenvolvedores na plataforma android tem um pequeno problema em ver diretame
 
 ### 3.1 Diagramas de Caso de Uso e Lista de casos de uso
 
-![](https://raw.githubusercontent.com/gustavosotnas/avd-launcher/master/assets/diagrams/avd-launcher_use_case_diagram.png)
+![](./assets/diagrams/avd-launcher_use_case_diagram.png)
 
 | Cor | Descrição |
 |-----|-----------|
