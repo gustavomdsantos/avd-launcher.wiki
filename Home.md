@@ -11,5 +11,9 @@ Acesse a barra lateral para navegar pelas páginas da Wiki do **AVD Launcher**.
 ### Registros de controle de mudanças
 [*Issues* do repositório](https://github.com/gustavosotnas/avd-launcher/issues)
 
-### Código fonte e outros artefatos
+### Código fonte
 [Repositório principal](https://github.com/gustavosotnas/avd-launcher)
+
+-------------------------------------------------------------------------------
+
+\* *Para acessar as pastas da Wiki de* ***diagramas*** *e* ***screenshots***, *é necessário fazer* **clone** *do repositório Wiki localmente:* https://github.com/gustavosotnas/avd-launcher.wiki.git
