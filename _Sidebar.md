@@ -7,9 +7,7 @@
 
 ### Requisitos e Arquitetura
  * [Documento de Especificação de Objetivos e Requisitos (EOR)](Documento de Especificação de Objetivos e Requisitos (EOR))
- * [Documento de Arquitetura de Software (DAS)](Documento de Arquitetura de Software (DAS))*
+ * [Documento de Arquitetura de Software (DAS)](Documento de Arquitetura de Software (DAS))
 
-### Construção
- * [Man page](Man page)*
-
-\* *À mando do professor, prováveis documentos à serem feitos durante o semestre de 2015/2*
+<!-- ### Construção
+ * [Man page](Man page) -->

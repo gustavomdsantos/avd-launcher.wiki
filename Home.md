@@ -16,4 +16,5 @@ Acesse a barra lateral para navegar pelas páginas da Wiki do **AVD Launcher**.
 
 -------------------------------------------------------------------------------
 
-\* *Para acessar as pastas da Wiki de* ***diagramas*** *e* ***screenshots***, *é necessário fazer* **clone** *do repositório Wiki localmente:* https://github.com/gustavosotnas/avd-launcher.wiki.git
+\* *Para acessar as pastas da Wiki de* ***diagramas*** *e* ***screenshots***, *é necessário fazer* **clone** *do repositório Wiki localmente:*<br>
+``git clone https://github.com/gustavosotnas/avd-launcher.wiki.git``
